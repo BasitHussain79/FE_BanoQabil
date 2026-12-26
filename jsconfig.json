@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    // Allows clean absolute imports like "@/components/ui/button" instead of "../../components/ui/button"
+    "paths": {
+      "@/*": ["./src/*"]
+    }
+  }
+}
